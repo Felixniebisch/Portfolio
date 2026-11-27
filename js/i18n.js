@@ -8,7 +8,7 @@
     'nav.about': 'About',
     'nav.resume': 'Resume',
     'footer.heading': "Let's talk.",
-    'footer.sub': 'Product, UX, AI or research - always up for a good conversation.',
+    'footer.sub': "Product, UX, AI or research: I'm always up for a good conversation.",
   };
 
   const STORAGE_KEY = 'site-lang';
